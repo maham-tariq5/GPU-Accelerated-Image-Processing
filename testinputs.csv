@@ -1,0 +1,22 @@
+## sharpening
+
+# RGB blurry image
+python3 a3.py -s 7 4.0 blurry.jpeg test_sharp_blurry.jpeg
+
+python3 a3.py -s 15 6.0 blurry.jpeg test_sharp_blurry.jpeg // really sharp
+
+# L greyscale blurry image
+python3 a3.py -s 5 2.5 b17_b.png test_sharp_b17_b.png
+
+# RGBA colour image (normal k)
+python3 a3.py -s 5 1.5 b17.png test_sharp_b17.png
+
+## noise reduction
+# RGB image
+python3 a3.py -n 5 1.5 citrus1.jpg test_denoise_citrus.jpg
+
+# L greyscale image
+python3 a3.py -n 5 1.5 b17_g.png test_denoise_b17_g.png
+
+# RGBA image
+python3 a3.py -n 5 1.5 b17.png test_denoise_b17.png
