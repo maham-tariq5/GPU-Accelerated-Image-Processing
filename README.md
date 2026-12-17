@@ -37,3 +37,16 @@ Image convolution and pixel-wise filtering are naturally data-parallel operation
 - **NumPy**
 - **Pillow** (`PIL`)
 
+## Results
+
+### Noise Reduction & Sharpening (`b17_g.png`)
+
+| Original | Noise Reduction (`-n`) | Sharpened (`-s`) |
+| :---: | :---: | :---: |
+| <img src="b17_g.png" width="260" alt="Original b17_g image"> | <img src="b-17-noise.png" width="260" alt="b17_g with noise reduction"> | <img src="b17_g_shapren.png" width="260" alt="Sharpened b17_g image"> |
+
+### Unsharp Mask Sharpening (`blurry.jpeg`)
+
+| Original (Blurry) | After Sharpening (`-s`) |
+| :---: | :---: |
+| <img src="blurry.jpeg" width="380" alt="Original blurry image"> | <img src="blurry-sharpening.jpeg" width="380" alt="Sharpened blurry image"> |
